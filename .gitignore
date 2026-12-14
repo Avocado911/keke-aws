@@ -1,0 +1,4 @@
+__pycache__/
+*.zip
+global-bundle.pem
+python/

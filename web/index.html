@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a10">
+  <title>keke?</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23f43f5e'/><stop offset='1' stop-color='%23fb923c'/></linearGradient></defs><path fill='url(%23g)' d='M18 6h28a14 14 0 0 1 14 14v14a14 14 0 0 1-14 14H26l-12 10v-10.6A14 14 0 0 1 4 34V20A14 14 0 0 1 18 6z'/><path d='M25 22a7 7 0 1 1 10 6.3c-2 1-3 2.5-3 4.7v1.5' fill='none' stroke='white' stroke-width='5' stroke-linecap='round'/><circle cx='32' cy='41.5' r='3.2' fill='white'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- iconos SVG (trazos de Lucide) y logo: se definen una vez y se usan con <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="keke-grad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#fb923c"/>
+      </linearGradient>
+    </defs>
+    <!-- logo: bocadillo de chat con una interrogacion -->
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path fill="url(#keke-grad)" d="M18 6h28a14 14 0 0 1 14 14v14a14 14 0 0 1-14 14H26l-12 10v-10.6A14 14 0 0 1 4 34V20A14 14 0 0 1 18 6z"/>
+      <path d="M25 22a7 7 0 1 1 10 6.3c-2 1-3 2.5-3 4.7v1.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="32" cy="41.5" r="3.2" fill="#fff"/>
+    </symbol>
+    <g>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></symbol>
+      <symbol id="i-comment" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    </g>
+  </svg>
+
+  <div class="bg"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <!-- mientras se comprueba el token guardado de esta pestaña -->
+  <div id="boot" class="center"><svg class="logo pulse" aria-label="keke?"><use href="#logo"/></svg></div>
+
+  <!-- pantalla de login (y registro si esta p3-register) -->
+  <main id="login-view" class="center" hidden>
+    <div class="card login-card">
+      <svg class="logo" aria-hidden="true"><use href="#logo"/></svg>
+      <h1 class="wordmark">keke<em>?</em></h1>
+      <p class="sub">Comparte fotos, vídeos y lo que se te pase por la cabeza</p>
+      <div id="auth-tabs" class="seg" hidden>
+        <button type="button" data-mode="login" class="active">Entrar</button>
+        <button type="button" data-mode="register">Crear cuenta</button>
+      </div>
+      <form id="login-form">
+        <label>Usuario <input id="username" autocomplete="username" required></label>
+        <label>Contraseña <input id="password" type="password" autocomplete="current-password" required></label>
+        <label id="password2-label" hidden>Repite la contraseña <input id="password2" type="password" autocomplete="new-password"></label>
+        <button id="login-btn" type="submit" class="btn primary">Entrar</button>
+      </form>
+      <p id="login-msg" class="msg"></p>
+    </div>
+  </main>
+
+  <!-- pantalla privada: solo se ve con sesion valida -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="brand wordmark"><svg class="logo small" aria-hidden="true"><use href="#logo"/></svg><span>keke<em>?</em></span></div>
+      <div class="user">
+        <span class="avatar" id="avatar"></span>
+        <div class="user-info">
+          <strong id="who"></strong>
+          <small>sesión hasta <span id="expires"></span></small>
+        </div>
+        <button id="logout" class="btn ghost" aria-label="Cerrar sesión"><svg class="icon"><use href="#i-logout"/></svg><span class="label">Cerrar sesión</span></button>
+      </div>
+    </header>
+
+    <nav id="tabs" class="tabs" hidden>
+      <button data-tab="wall" class="active"><svg class="icon"><use href="#i-home"/></svg>Mi muro</button>
+      <button data-tab="feed" data-needs="social"><svg class="icon"><use href="#i-users"/></svg>Siguiendo</button>
+      <button data-tab="explore" data-needs="social"><svg class="icon"><use href="#i-compass"/></svg>Explorar</button>
+      <button data-tab="profile" data-needs="profile"><svg class="icon"><use href="#i-user"/></svg>Perfil</button>
+      <button data-tab="mod" data-needs="admin"><svg class="icon"><use href="#i-shield"/></svg>Moderar</button>
+    </nav>
+
+    <main class="feed">
+      <!-- Mi muro: lo obligatorio -->
+      <section id="tab-wall">
+        <form id="post-form" class="card composer">
+          <textarea id="texto" maxlength="1000" rows="3" placeholder="¿Qué se te pasa por la cabeza?" required></textarea>
+          <div id="preview" class="preview" hidden></div>
+          <div class="composer-bar">
+            <label class="btn ghost file-btn">
+              <svg class="icon"><use href="#i-image"/></svg> Foto o vídeo
+              <input id="file" type="file" accept="image/jpeg,image/png,image/webp,video/mp4">
+            </label>
+            <span id="file-name" class="file-name"></span>
+            <span id="counter" class="counter">0 / 1000</span>
+            <button id="post-btn" type="submit" class="btn primary">Publicar</button>
+          </div>
+          <p id="post-msg" class="msg"></p>
+        </form>
+        <h2>Mis publicaciones</h2>
+        <ul id="posts" class="posts"></ul>
+      </section>
+
+      <!-- Siguiendo: publicaciones de la gente que sigo -->
+      <section id="tab-feed" hidden>
+        <h2>De la gente que sigues</h2>
+        <ul id="feed-posts" class="posts"></ul>
+      </section>
+
+      <!-- Explorar: buscar usuarios y seguirlos -->
+      <section id="tab-explore" hidden>
+        <form id="search-form" class="card search">
+          <input id="search-q" placeholder="Buscar usuarios por nombre" maxlength="20" autocomplete="off" aria-label="Buscar usuarios">
+          <button class="btn primary"><svg class="icon"><use href="#i-search"/></svg>Buscar</button>
+        </form>
+        <ul id="search-results" class="people"></ul>
+        <h2>Sugerencias para ti</h2>
+        <ul id="suggestions" class="people"></ul>
+        <h2>Sigues a</h2>
+        <ul id="following" class="people"></ul>
+      </section>
+
+      <!-- Moderar: solo el admin (la Lambda lo comprueba otra vez en cada peticion) -->
+      <section id="tab-mod" hidden>
+        <h2>Últimas publicaciones de todo el mundo</h2>
+        <ul id="mod-posts" class="posts"></ul>
+      </section>
+
+      <!-- Perfil: el mio (editable) o el de otro -->
+      <section id="tab-profile" hidden>
+        <div class="card profile" id="profile-card">
+          <div class="profile-head">
+            <span class="avatar big" id="p-avatar"></span>
+            <div>
+              <h3 id="p-name"></h3>
+              <p id="p-bio" class="bio"></p>
+              <div class="stats"><span id="p-posts"></span><span id="p-followers"></span><span id="p-following"></span></div>
+            </div>
+            <button id="p-follow" class="btn primary" hidden></button>
+          </div>
+          <p id="profile-error" class="msg error"></p>
+          <form id="profile-form" hidden>
+            <label>Biografía <textarea id="bio" maxlength="300" rows="2" placeholder="Cuéntanos algo"></textarea></label>
+            <div class="composer-bar">
+              <label class="btn ghost file-btn">
+                <svg class="icon"><use href="#i-image"/></svg> Cambiar avatar
+                <input id="avatar-file" type="file" accept="image/jpeg,image/png,image/webp">
+              </label>
+              <button class="btn primary" style="margin-left:auto">Guardar</button>
+            </div>
+            <p id="profile-msg" class="msg"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
