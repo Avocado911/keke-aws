@@ -30,15 +30,15 @@ No frameworks: Python 3.12 with the standard library plus PyMySQL and boto3 on t
 
 | | Feature | How |
 |---|---|---|
-| 🔐 | **Sign up and log in** | Passwords stored as **PBKDF2-SHA256** (600,000 iterations, random salt). Login gives a random 256-bit token that lasts 1 hour |
-| 🚫 | **Brute-force lockout** | 3 failed logins in a row lock the account for 5 minutes (`423 Locked`) |
-| 🚪 | **Real logout** | The session is **revoked in the database**: a copied token stops working at once |
-| 🖼️ | **Posts with photo or video** | JPEG, PNG or WebP up to 10 MiB, MP4 up to 50 MiB, uploaded directly to S3 |
-| 👤 | **Profile and avatar** | Bio and avatar image, stored in S3 under the user's own folder |
-| 🔎 | **Search and suggestions** | Find users by name; "suggested for you" skips people you already follow |
-| ➕ | **Follow / unfollow** | And a **Following** feed with the posts of the people you follow |
-| 👍 | **Likes, dislikes and comments** | Only on your own posts or on posts of people you follow |
-| 🗑️ | **Delete and moderation** | Delete your posts and comments; an admin tab sees and removes anything (the file in S3 goes too) |
+| <img src="docs/assets/icons/key-round.svg" width="32" height="32" alt=""> | **Sign up and log in** | Passwords stored as **PBKDF2-SHA256** (600,000 iterations, random salt). Login gives a random 256-bit token that lasts 1 hour |
+| <img src="docs/assets/icons/shield-ban.svg" width="32" height="32" alt=""> | **Brute-force lockout** | 3 failed logins in a row lock the account for 5 minutes (`423 Locked`) |
+| <img src="docs/assets/icons/log-out.svg" width="32" height="32" alt=""> | **Real logout** | The session is **revoked in the database**: a copied token stops working at once |
+| <img src="docs/assets/icons/image-play.svg" width="32" height="32" alt=""> | **Posts with photo or video** | JPEG, PNG or WebP up to 10 MiB, MP4 up to 50 MiB, uploaded directly to S3 |
+| <img src="docs/assets/icons/circle-user.svg" width="32" height="32" alt=""> | **Profile and avatar** | Bio and avatar image, stored in S3 under the user's own folder |
+| <img src="docs/assets/icons/search.svg" width="32" height="32" alt=""> | **Search and suggestions** | Find users by name; "suggested for you" skips people you already follow |
+| <img src="docs/assets/icons/user-plus.svg" width="32" height="32" alt=""> | **Follow / unfollow** | And a **Following** feed with the posts of the people you follow |
+| <img src="docs/assets/icons/thumbs-up.svg" width="32" height="32" alt=""> | **Likes, dislikes and comments** | Only on your own posts or on posts of people you follow |
+| <img src="docs/assets/icons/trash-2.svg" width="32" height="32" alt=""> | **Delete and moderation** | Delete your posts and comments; an admin tab sees and removes anything (the file in S3 goes too) |
 
 ## Architecture
 
